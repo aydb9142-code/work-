@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>شركتنا - صيانة الاكتويترات</title>
+  <style>
+    /* === Reset & Base === */
+    * {margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",Tahoma,sans-serif;}
+    body {background:#f5f5f7;color:#1d1d1f;line-height:1.6;}
+    a {text-decoration:none;color:inherit;}
+    img {max-width:100%;display:block;}
+
+    /* === Layout === */
+    header {
+      background:linear-gradient(135deg,#000,#1d1d1f);
+      color:#fff;padding:20px 40px;
+      display:flex;align-items:center;justify-content:space-between;
+      position:sticky;top:0;z-index:1000;
+      box-shadow:0 4px 10px rgba(0,0,0,.25);
+    }
+    header h1 {font-size:24px;font-weight:700;}
+    nav ul {display:flex;gap:25px;list-style:none;}
+    nav a {color:#f5f5f7;font-weight:500;transition:.3s;}
+    nav a:hover {color:#2997ff;}
+
+    /* === Hero === */
+    .hero {
+      height:85vh;
+      background:url("صورة\ واتساب\ بتاريخ\ 2025-09-10\ في\ 17.02.29_4fec7cce.jpg") center/cover no-repeat;
+      display:flex;align-items:center;justify-content:center;
+      text-align:center;color:#fff;position:relative;
+    }
+    .hero::after {
+      content:"";position:absolute;inset:0;background:rgba(0,0,0,0.55);
+    }
+    .hero-content {position:relative;z-index:1;max-width:700px;padding:20px;}
+    .hero h2 {font-size:40px;margin-bottom:15px;font-weight:700;}
+    .hero p {font-size:18px;margin-bottom:30px;opacity:.95;}
+    .cta-btn {
+      background:#2997ff;color:#fff;
+      padding:14px 32px;border-radius:50px;
+      font-size:17px;font-weight:600;
+      display:inline-block;transition:.4s;
+      box-shadow:0 8px 20px rgba(41,151,255,.4);
+    }
+    .cta-btn:hover {background:#0077ed;transform:translateY(-3px);}
+
+    /* === Sections === */
+    section {padding:80px 40px;max-width:1200px;margin:auto;}
+    .section-title {text-align:center;font-size:28px;margin-bottom:18px;}
+    .lead {text-align:center;font-size:17px;color:#6e6e73;margin-bottom:50px;}
+
+    /* === Services === */
+    .services {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;}
+    .service-card {
+      background:#fff;border-radius:20px;
+      padding:35px;text-align:center;
+      box-shadow:0 6px 20px rgba(0,0,0,.08);
+      transition:.4s;
+    }
+    .service-card:hover {transform:translateY(-6px) scale(1.02);box-shadow:0 10px 28px rgba(0,0,0,.14);}
+    .service-card h3 {margin:15px 0;font-size:20px;}
+
+    /* === Portfolio === */
+    .portfolio-grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:22px;
+      margin-top:30px;
+    }
+    .p-item {
+      position:relative;
+      border-radius:18px;
+      overflow:hidden;
+      background-size:cover;
+      background-position:center;
+      height:250px;
+      cursor:pointer;
+      box-shadow:0 10px 28px rgba(0,0,0,0.1);
+      transition:transform .4s ease, box-shadow .4s ease;
+    }
+    .p-item:hover {
+      transform:translateY(-8px) scale(1.03);
+      box-shadow:0 18px 40px rgba(0,0,0,0.15);
+    }
+    .p-item .overlay {
+      position:absolute;inset:0;
+      background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.7) 100%);
+      color:#fff;
+      display:flex;flex-direction:column;justify-content:flex-end;
+      padding:20px;opacity:0;transition:opacity .4s;
+    }
+    .p-item:hover .overlay {opacity:1;}
+    .p-item h3 {margin:0;font-size:19px;font-weight:700;}
+    .p-item p {margin:6px 0 0;font-size:14px;opacity:.9;}
+
+    /* === Contact === */
+    .contact {text-align:center;}
+    .contact a {
+      display:inline-block;
+      background:#25D366;
+      color:#fff;padding:14px 30px;
+      border-radius:50px;font-size:18px;font-weight:600;
+      box-shadow:0 8px 20px rgba(37,211,102,.4);
+      transition:.3s;
+    }
+    .contact a:hover {background:#1ebe5d;transform:translateY(-3px);}
+
+    /* === Footer === */
+    footer {
+      background:#000;color:#aaa;
+      text-align:center;padding:20px;
+      font-size:14px;margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>شركتنا</h1>
+    <nav>
+      <ul>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#portfolio">معرض الأعمال</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>خدمات صيانة الاكتويترات باحترافية</h2>
+      <p>حلول هندسية متكاملة، جودة عالية، وموثوقية على مستوى عالمي.</p>
+      <a href="https://wa.me/201102890658" class="cta-btn">تواصل عبر واتساب</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2 class="section-title">خدماتنا</h2>
+    <p class="lead">نقدم باقة متكاملة من الخدمات لضمان أعلى أداء وكفاءة.</p>
+    <div class="services">
+      <div class="service-card">
+        <img src="https://img.icons8.com/ios-filled/80/2997ff/maintenance.png" alt="">
+        <h3>صيانة متقدمة</h3>
+        <p>خدمة دقيقة لإصلاح وصيانة الاكتويترات بأحدث التقنيات.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://img.icons8.com/ios-filled/80/2997ff/engineering.png" alt="">
+        <h3>تركيب احترافي</h3>
+        <p>تنفيذ وتركيب أنظمة إلكترونية مع ضمان أعلى مستويات الجودة.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://img.icons8.com/ios-filled/80/2997ff/idea.png" alt="">
+        <h3>حلول مبتكرة</h3>
+        <p>ابتكار حلول عملية وذكية لتطوير بيئة عملك الصناعية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <h2 class="section-title">معرض الأعمال</h2>
+    <p class="lead">بعض من أعمالنا المميزة في مجال الصيانة والهندسة الإلكترونية — جودة تلمسها بنفسك.</p>
+    <div class="portfolio-grid">
+      <div class="p-item" style="background-image:url('https://www.proactuator.com/wp-content/uploads/2023/04/AUMA-underwater-valve-control-actuators.jpg.webp')">
+        <div class="overlay">
+          <h3>إصلاح لوحات تحكم</h3>
+          <p>صيانة متقدمة للوحات مصانع إنتاجية.</p>
+        </div>
+      </div>
+      <div class="p-item" style="background-image:url('data:image/jpeg;base64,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')">
+        <div class="overlay">
+          <h3>تركيب أنظمة صناعية</h3>
+          <p>تنفيذ متكامل لخطوط إلكترونية في مصنع.</p>
+        </div>
+      </div>
+      <div class="p-item" style="background-image:url('https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6e-aewSm_ER7CmJ_szfLRhg4Ns7DCNsXCNAxZyYG3pBoDd3CD')">
+        <div class="overlay">
+          <h3>اختبارات دقيقة</h3>
+          <p>قياسات واختبارات متقدمة للدوائر الإلكترونية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">تواصل معنا</h2>
+    <p class="lead">نسعد بخدمتك على مدار الساعة — تواصل معنا مباشرة عبر واتساب.</p>
+    <a href="https://wa.me/201102890658">تواصل عبر واتساب</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة - شركتنا</p>
+  </footer>
+</body>
+</html>
